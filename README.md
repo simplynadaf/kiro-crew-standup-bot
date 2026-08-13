@@ -13,7 +13,7 @@
 
 **5 files. 5 minutes. Never write "worked on X" again.**
 
-An AI agent that reads your git commits every morning and generates formatted standup notes — installed with one command on [Kiro Crew](https://github.com/kirodotdev/KiroCrew).
+An AI agent that reads your git commits every morning and generates formatted standup notes - installed with one command on [Kiro Crew](https://github.com/kirodotdev/KiroCrew).
 
 [📺 Watch the Demo](https://youtu.be/-TkMTNAKcAY) · [🚀 Quick Start](#-quick-start) · [📦 App Structure](#-app-structure) · [📝 Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about)
 
@@ -90,7 +90,7 @@ Analyze every commit individually, group by feature area.
 
 Payment Processing:
 • Implemented rate limiting middleware for /api/payments (100 req/min per key)
-• Fixed currency conversion rounding bug — was truncating before conversion
+• Fixed currency conversion rounding bug - was truncating before conversion
 • Added retry logic for failed Stripe webhook deliveries (exponential backoff)
 
 API & Documentation:
@@ -102,8 +102,8 @@ Infrastructure:
 • Added CloudWatch alarms for payment failure rate > 5%
 
 ## What's Blocked
-• PCI compliance security review — waiting on AppSec team (2 days)
-• Stripe Connect onboarding — blocked on legal approval
+• PCI compliance security review - waiting on AppSec team (2 days)
+• Stripe Connect onboarding - blocked on legal approval
 
 ## What's Next
 • Implement subscription billing with usage-based metering
@@ -161,16 +161,16 @@ PR this to the app registry → merged → any Crew user installs with one click
 
 ## 🔗 Related
 
-- [Kiro Crew](https://github.com/kirodotdev/KiroCrew) — The open-source AI agent orchestrator
-- [Build Your First App](https://kiro.dev/docs/crew/apps/build-first-app/) — Official App Kit docs
-- [Full Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about) — Step-by-step walkthrough with video
-- [YouTube Demo](https://youtu.be/-TkMTNAKcAY) — 5-minute video walkthrough
+- [Kiro Crew](https://github.com/kirodotdev/KiroCrew) - The open-source AI agent orchestrator
+- [Build Your First App](https://kiro.dev/docs/crew/apps/build-first-app/) - Official App Kit docs
+- [Full Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about) - Step-by-step walkthrough with video
+- [YouTube Demo](https://youtu.be/-TkMTNAKcAY) - 5-minute video walkthrough
 
 ---
 
 ## 📄 License
 
-MIT — use it, modify it, publish your own version.
+MIT - use it, modify it, publish your own version.
 
 ---
 
@@ -178,7 +178,7 @@ MIT — use it, modify it, publish your own version.
 
 ### Built by
 
-**Sarvar Nadaf** — Cloud Architect @ Big 4 | 7x AWS Certified | 200+ Articles
+**Sarvar Nadaf** - Cloud Architect @ Big 4 | 7x AWS Certified | 200+ Articles
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sarvarnadaf.com-000?style=flat-square&logo=vercel)](https://sarvarnadaf.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sarvar04-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sarvar04/)
@@ -190,6 +190,6 @@ MIT — use it, modify it, publish your own version.
 
 ---
 
-⭐ **Star this repo** if you found it useful — it helps others discover it!
+⭐ **Star this repo** if you found it useful - it helps others discover it!
 
 </div>

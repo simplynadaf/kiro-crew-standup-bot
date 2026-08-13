@@ -21,12 +21,12 @@ When generating standup notes from git activity:
 Always structure the output as:
 
 ### What I Did
-- Completed [feature/fix] — [brief description from commit message]
+- Completed [feature/fix] - [brief description from commit message]
 - Merged PR #X: [title]
 
 ### What's Blocked
 - PR #X waiting for review since [date]
-- CI failing on [branch] — [error summary]
+- CI failing on [branch] - [error summary]
 - (or "Nothing blocking" if clean)
 
 ### What's Next
