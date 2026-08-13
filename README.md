@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # 🤖 Daily Standup Bot
 
@@ -193,4 +193,3 @@ MIT — use it, modify it, publish your own version.
 ⭐ **Star this repo** if you found it useful — it helps others discover it!
 
 </div>
-]]>
