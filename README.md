@@ -15,7 +15,7 @@
 
 An AI agent that reads your git commits every morning and generates formatted standup notes — installed with one command on [Kiro Crew](https://github.com/kirodotdev/KiroCrew).
 
-[📺 Watch the Demo](#-demo) · [🚀 Quick Start](#-quick-start) · [📦 App Structure](#-app-structure) · [📝 Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about)
+[📺 Watch the Demo](https://youtu.be/-TkMTNAKcAY) · [🚀 Quick Start](#-quick-start) · [📦 App Structure](#-app-structure) · [📝 Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about)
 
 </div>
 
@@ -35,6 +35,8 @@ An AI agent that reads your git commits every morning and generates formatted st
 ## 🎬 Demo
 
 <div align="center">
+
+[![Watch the Demo](https://img.youtube.com/vi/-TkMTNAKcAY/maxresdefault.jpg)](https://youtu.be/-TkMTNAKcAY)
 
 *Agent analyzes 11 commits → generates standup in 9 seconds → dashboard updates live*
 
@@ -162,6 +164,7 @@ PR this to the app registry → merged → any Crew user installs with one click
 - [Kiro Crew](https://github.com/kirodotdev/KiroCrew) — The open-source AI agent orchestrator
 - [Build Your First App](https://kiro.dev/docs/crew/apps/build-first-app/) — Official App Kit docs
 - [Full Article](https://dev.to/sarvar_04/i-built-a-custom-kiro-crew-app-in-5-minutes-the-app-kit-nobodys-talking-about) — Step-by-step walkthrough with video
+- [YouTube Demo](https://youtu.be/-TkMTNAKcAY) — 5-minute video walkthrough
 
 ---
 
