@@ -36,7 +36,7 @@ An AI agent that reads your git commits every morning and generates formatted st
 
 <div align="center">
 
-[![Watch the Demo](https://img.youtube.com/vi/-TkMTNAKcAY/maxresdefault.jpg)](https://youtu.be/-TkMTNAKcAY)
+[![Watch the Demo](assets/thumbnail.png)](https://youtu.be/-TkMTNAKcAY)
 
 *Agent analyzes 11 commits → generates standup in 9 seconds → dashboard updates live*
 
