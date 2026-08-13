@@ -1,0 +1,37 @@
+{
+  "name": "standup-bot",
+  "version": "1.0.0",
+  "displayName": "Daily Standup Bot",
+  "description": "Auto-generates standup notes from git commits. Runs daily at 9 AM Mon-Fri.",
+  "author": "sarvar_04",
+  "agents": ["agents/standup-agent.json"],
+  "skills": ["skills/standup-format"],
+  "ui": {
+    "entry": "dist/index.mjs",
+    "pages": [
+      {
+        "route": "/apps/standup-bot",
+        "label": "Standups",
+        "icon": "ClipboardList"
+      }
+    ]
+  },
+  "crons": [
+    {
+      "name": "morning-standup",
+      "cron_expr": "0 9 * * 1-5",
+      "message": "Generate today's standup summary from yesterday's git activity across all repos in ~/projects/",
+      "agent": "standup-agent"
+    }
+  ],
+  "permissions": {
+    "api": ["/api/crons", "/api/status", "/api/apps/standup-bot"],
+    "events": ["notification"],
+    "storage": true,
+    "cron": true
+  },
+  "setup": {
+    "onInstall": "cd ui && npm install && npm run build",
+    "onUpdate": "cd ui && npm install && npm run build"
+  }
+}
